@@ -1,4 +1,2 @@
 I am Master
-login
-Payment
-Google Pay
+Comment
